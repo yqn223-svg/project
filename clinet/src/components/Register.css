@@ -1,0 +1,95 @@
+/* Full page background & centering */
+
+.register-page {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(#fce7c8, #fce7c8);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card styling */
+.register-card {
+    margin: 0 auto;
+}
+
+/* Center the logo */
+.logo-img {
+    width: 180px;
+    margin: 0 auto 10px;
+    display: block;
+}
+
+/* Title and subtitle */
+.title {
+    font-size: 40px;
+    font-weight: bold;
+    color: #147d7d;
+    text-align: center;
+    width: 100%;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input wrapper with icon */
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 2px solid #3baea0;
+    border-radius: 10px;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    width: 380px;
+}
+
+/* Icon alignment */
+.icon {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+/* Input field */
+.input-box {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Register Button */
+.register-btn {
+    display: block;
+    margin: 20px auto 0;
+    /* centers the button */
+    width: 60%;
+    /* optional: make button smaller */
+    background: #ff9753 !important;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 12px;
+}
+
+/* Error message */
+.error {
+    color: red;
+    font-size: 14px;
+    text-align: left;
+}
+
+/* Server message */
+.message {
+    margin-top: 10px;
+    font-size: 16px;
+    color: green;
+}
